@@ -2,7 +2,7 @@
 
 A collection of 12 Bash shell scripts with their questions, source code and sample output, presented as a terminal-themed website.
 
-**Live website:** https://chhipachetan1-lab.github.io/YOUR-REPO-NAME/
+**Live website:** https://chhipachetan1-lab.github.io/Linux_Assignment/
 
 | | |
 |---|---|
@@ -64,7 +64,7 @@ Requirements: a Linux terminal (or WSL on Windows) with **Bash 4.0 or newer**. P
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/chhipachetan1-lab/YOUR-REPO-NAME.git
+git clone [https://chhipachetan1-lab.github.io/Linux_Assignment/]
 cd YOUR-REPO-NAME/scripts
 
 # 2. Run any program
@@ -77,14 +77,6 @@ chmod +x assi1.sh
 
 > If you run a script with `sh` instead of `bash`, programs that use arrays or `${var^^}` will fail. Always use `bash`.
 
-## Sample run
-
-```text
-chetan@linux:~$ bash assi12.sh
-Enter A number
-153
-153 Is Armstrong Number
-```
 
 ## Website features
 
@@ -104,7 +96,7 @@ Enter A number
 **Chetan Chhipa**
 BCA 1st Semester, Dezyne École College
 
-GitHub: [@chhipachetan1-lab](https://github.com/chhipachetan1-lab)
+GitHub: [@chhipachetan1-lab](https://chhipachetan1-lab.github.io/Linux_Assignment/)
 
 ---
 
